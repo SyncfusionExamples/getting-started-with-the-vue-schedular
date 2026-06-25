@@ -36,5 +36,5 @@ Run `npm run serve` command for a dev server. Navigate to `http://localhost:8080
 
 ## Further help
 
-To get more help on the vue CLI use go check out the [Vue-Cli README](https://github.com/vuejs/vue-cli/blob/master/README.md).
+To get more help on the vue CLI use go check out the [Vue-Cli README](https://github.com/vuejs/vue-cli/blob/master/README.md?utm_source=github&utm_medium=listing&utm_campaign=vue-scheduler-github-samples).
 
